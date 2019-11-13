@@ -25,7 +25,7 @@ Add initial API framework
 	....
 
 2. Repository 
-        * static code analysis
-        * CI Travis
+* static code analysis
+* CI Travis
 
 3. ~ 15 TCs / person
