@@ -1,37 +1,31 @@
-API Test Trello
-First meeting
+# API Test Trello
+First meeting notes:
 
-Boards
+Boards Endpoint is going to be use in general.
+Endpoints to be covered by each teammate:
+* Members --> Marco
+* Cards --> Carmen
+* Check lists --> Mary
+* Lists --> Emely
+* Custom Fields --> Ruben
 
-Members Marco
-Cards Carmen
-Check lists Mary
-Lists Emely
-Custom Fields Ruben
+# Action items:
+Create trello accounts
+Add tasks into the Project board
+Add initial API framework
+5 scenarios on Sprint1 should be done
 
-
-Creacion cuentas
-Agregar tareas
-Agregar API framework
-5 scenarios sprint
-
-
-Project
-
+# Project
 1. Exploratory testing.
-
 	Features
-
 	1. Acceptance
 	2. Functional
 	3. Negatives
 	4. Boundary 
 	....
 
-2. repository 
-
+2. Repository 
 	static code analysis
-	CI travis / jenkins
-		run api tests
+	CI travis
 
 3. ~ 15 TCs / person
