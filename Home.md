@@ -10,10 +10,10 @@ Endpoints to be covered by each teammate:
 * Custom Fields --> Ruben
 
 # Action items:
-Create trello accounts
-Add tasks into the Project board
-Add initial API framework
-5 scenarios on Sprint1 should be done
+* Create trello accounts
+* Add tasks into the Project board
+* Add initial API framework
+* 5 scenarios on Sprint1 should be done
 
 # Project
 1. Exploratory testing.
