@@ -22,7 +22,8 @@ The design of scenarios includes Features for:
 	2. Functional
 	3. Negatives
 	4. Boundary
-Feature files are located in trello-tests-01\src\test\resources\features
+
+Feature files are located in> trello-tests-01\src\test\resources\features
 
 2. Repository 
 * static code analysis
