@@ -3,7 +3,7 @@ First meeting notes:
 
 Boards Endpoint is going to be use in general.
 Endpoints to be covered by each teammate:
-* Members --> Marco
+* Boards --> Marco
 * Cards --> Carmen
 * Check lists --> Mary
 * Lists --> Emely
